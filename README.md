@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hello, I'm nyxie
 
-<!--
-**nyxie-design/nyxie-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd year mechanical engineering student @ RMIT - this is the budding of my portfolio
 
-Here are some ideas to get you started:
+- My CAD software of choice is SolidWorks
+- Goals: 2-3 flagship projects displaying the itterative design process and report writing skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- Currently none
+
+## Contact
+- LinkedIn:
+- Email:
+
